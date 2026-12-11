@@ -167,7 +167,7 @@ const qaDatabase = [
     },
     {
         question: 'How can I download the app?',
-        answer: 'Click the "Download App" button on this website, or visit the Google Play Store (coming soon).'
+        answer: 'The app is unavailable right now. Please check back on this website later.'
     },
     {
         question: 'What is your success rate?',
